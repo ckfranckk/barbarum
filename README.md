@@ -20,8 +20,8 @@ styles.css          sistema visual e responsividade
 script.js           menu, abas, barras, colmeia, progresso
 favicon.svg         favo de mel
 assets/fonts/       Fraunces + Inter (woff2 locais, subset latin/latin-ext)
-assets/img/         logo e ilustrações usadas na página
-assets/source/      cópias dos anexos originais e ilustrações não usadas
+assets/img/         logo, foto do produto (recorte) e ilustrações usadas
+assets/source/      anexos originais, foto original e ilustrações não usadas
 ```
 
 ## Fontes do conteúdo
@@ -30,6 +30,7 @@ assets/source/      cópias dos anexos originais e ilustrações não usadas
 | --- | --- |
 | `assets/source/resumo.docx` | Fonte primária: introdução, referencial, método, resultados, limitações, conclusão e referências |
 | `assets/source/slides.pptx` | Identidade visual, sequência narrativa e slides de custo/tributos (13–15) |
+| `assets/source/produto-original.png` | Foto real do frasco, cedida pelo grupo; o recorte transparente usado no hero é `assets/img/barbarum-produto.webp` |
 | `assets/img/barbarum-logo.jpg` | Logo do slide 1, usada no projeto |
 | `assets/img/plant-illustration.png`, `bee-illustration.png` | Ilustrações extraídas do deck |
 
@@ -58,7 +59,7 @@ assets/source/      cópias dos anexos originais e ilustrações não usadas
 - **“PEHG” não foi expandido.** O slide 13 abrevia o conservante; o site usa os nomes completos do `.docx` (fenoxietanol e etilhexilglicerina) em vez de equiparar a sigla.
 - **Disciplinas.** O deck lista Química, Biologia, Matemática e Ciências; a página repete exatamente essas quatro áreas. A disciplina escolar única não é declarada nos documentos.
 - **3º trimestre.** A informação vem do contexto do trabalho e do rodapé; não há data ou disciplina inventada.
-- **Frasco.** O frasco de 100 mL é uma ilustração SVG autoral, não uma foto do produto. Nenhuma imagem gerada por IA ou de banco foi usada.
+- **Frasco.** A foto do hero é o registro real do protótipo (fundo removido, original em `assets/source/produto-original.png`). As demais ilustrações vêm do deck; nenhuma imagem gerada por IA ou de banco foi usada.
 - **Números não arredondados.** Médias, pH e custos aparecem como nos documentos; a página não cria metas, comparativos ou claims clínicos.
 
 ## Sistema visual
