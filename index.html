@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbarum — Sérum fortalecedor de barba</title>
+<meta name="description" content="Sérum fortalecedor de barba com mel, jojoba e rícino. Emulsão leve de pH 5,2, avaliada em teste sensorial com 20 voluntários. Projeto escolar do 3º trimestre.">
+<meta name="theme-color" content="#141C17">
+<meta property="og:title" content="Barbarum — Sérum fortalecedor de barba">
+<meta property="og:description" content="Mel, jojoba e rícino em uma emulsão leve de pH 5,2. Resultados do teste sensorial com 20 voluntários.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/barbarum-logo.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/fraunces-normal-latin-300-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-normal-latin-300-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Barbarum — voltar ao início">
+      <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2.4 20.4 7.2v9.6L12 21.6 3.6 16.8V7.2Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M12 7.1 16.4 9.6v5L12 17.1 7.6 14.6v-5Z" fill="currentColor"/>
+      </svg>
+      <span class="brand__word">Barbarum</span>
+    </a>
+    <nav class="nav__links" aria-label="Seções do site">
+      <a href="#formula">A fórmula</a>
+      <a href="#metodo">Método</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#projeto">Projeto</a>
+    </nav>
+    <div class="nav__end">
+      <a class="btn btn--small" href="#resultados">Ver resultados</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu de navegação" hidden>
+  <div class="menu__top">
+    <a class="brand" href="#top" aria-label="Barbarum — voltar ao início">
+      <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2.4 20.4 7.2v9.6L12 21.6 3.6 16.8V7.2Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="M12 7.1 16.4 9.6v5L12 17.1 7.6 14.6v-5Z" fill="currentColor"/>
+      </svg>
+      <span class="brand__word">Barbarum</span>
+    </a>
+    <button class="menu__close" type="button" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <nav class="menu__links" aria-label="Menu principal">
+    <a href="#problema"><span>01</span> O problema</a>
+    <a href="#formula"><span>02</span> A fórmula</a>
+    <a href="#metodo"><span>03</span> Método</a>
+    <a href="#resultados"><span>04</span> Resultados</a>
+    <a href="#colmeia"><span>05</span> A colmeia</a>
+    <a href="#projeto"><span>06</span> Projeto</a>
+    <a href="#conclusao"><span>07</span> Conclusão</a>
+  </nav>
+  <div class="menu__foot">
+    <span>Sérum fortalecedor de barba · 100 mL</span>
+    <span>pH 5,2 ± 0,1</span>
+  </div>
+</div>
+
+<main id="conteudo">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__glow"></div>
+      <div class="comb-field" data-comb-field></div>
+      <div class="hero__ring"></div>
+      <div class="hero__ring hero__ring--small"></div>
+    </div>
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow" data-enter style="--i:0"><span class="eyebrow__line"></span>Barbarum · Sérum fortalecedor de barba · 100 mL</p>
+        <h1 class="display" id="hero-title" data-enter style="--i:1">Cuidado que <br>vem da <em>colmeia</em>.</h1>
+        <p class="hero__lead" data-enter style="--i:2">Mel, jojoba e rícino em uma emulsão leve, de pH 5,2, desenvolvida para a pele facial e para os fios da barba.</p>
+        <div class="hero__actions" data-enter style="--i:3">
+          <a class="btn" href="#formula">Explorar a fórmula
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="link-arrow" href="#resultados">Ver resultados
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__visual" data-enter style="--i:2">
+        <div class="bottle-stage">
+          <svg class="bottle" viewBox="0 0 480 780" role="img" aria-labelledby="bottle-title bottle-desc">
+            <title id="bottle-title">Frasco do sérum Barbarum</title>
+            <desc id="bottle-desc">Frasco âmbar de 100 mL com conta-gotas e rótulo creme, identificado como sérum fortalecedor de barba.</desc>
+            <defs>
+              <linearGradient id="bb-glass" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#F7CE8A"/><stop offset=".12" stop-color="#E2A24A"/>
+                <stop offset=".38" stop-color="#B96C1D"/><stop offset=".62" stop-color="#7E3F0C"/>
+                <stop offset=".86" stop-color="#4E2405"/><stop offset="1" stop-color="#2E1302"/>
+              </linearGradient>
+              <linearGradient id="bb-liquid" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#F2B45E"/><stop offset=".45" stop-color="#B96A18"/><stop offset="1" stop-color="#5A2A06"/>
+              </linearGradient>
+              <linearGradient id="bb-cap" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#3A3F3A"/><stop offset=".2" stop-color="#171A17"/>
+                <stop offset=".55" stop-color="#0C0E0C"/><stop offset=".85" stop-color="#222622"/><stop offset="1" stop-color="#0A0B0A"/>
+              </linearGradient>
+              <linearGradient id="bb-label" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FBF6E9"/><stop offset="1" stop-color="#EFE3C8"/>
+              </linearGradient>
+              <linearGradient id="bb-shine" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="bb-shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+              <filter id="bb-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+              <clipPath id="bb-body">
+                <path d="M200 200 L200 236 C168 258 120 282 120 348 L120 662 C120 694 146 716 178 716 L302 716 C334 716 360 694 360 662 L360 348 C360 282 312 258 280 236 L280 200 Z"/>
+              </clipPath>
+            </defs>
+            <ellipse cx="240" cy="736" rx="150" ry="18" fill="#000" opacity=".45" filter="url(#bb-shadow)"/>
+            <path d="M200 200 L200 236 C168 258 120 282 120 348 L120 662 C120 694 146 716 178 716 L302 716 C334 716 360 694 360 662 L360 348 C360 282 312 258 280 236 L280 200 Z" fill="url(#bb-glass)"/>
+            <g clip-path="url(#bb-body)">
+              <rect x="120" y="392" width="240" height="330" fill="url(#bb-liquid)" opacity=".92"/>
+              <ellipse cx="240" cy="392" rx="120" ry="14" fill="#F7CE8A" opacity=".35"/>
+              <ellipse cx="240" cy="392" rx="120" ry="14" fill="none" stroke="#FBE3B8" stroke-opacity=".35"/>
+              <circle cx="180" cy="520" r="2.4" fill="#FFE1AE" opacity=".35"/>
+              <circle cx="205" cy="600" r="1.8" fill="#FFE1AE" opacity=".3"/>
+              <circle cx="300" cy="560" r="2" fill="#FFE1AE" opacity=".25"/>
+            </g>
+            <path d="M142 350 C142 300 172 274 194 258 L194 660 C172 658 142 638 142 612 Z" fill="url(#bb-shine)" opacity=".22" filter="url(#bb-soft)"/>
+            <path d="M338 352 C338 304 310 278 288 262 L288 656 C310 654 338 636 338 610 Z" fill="#FFD79A" opacity=".14" filter="url(#bb-soft)"/>
+            <path d="M158 330 C158 300 176 282 190 270" fill="none" stroke="#FFF3D6" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+            <g>
+              <rect x="146" y="344" width="188" height="246" rx="5" fill="url(#bb-label)"/>
+              <rect x="154" y="352" width="172" height="230" rx="2" fill="none" stroke="#C58A2B" stroke-opacity=".65"/>
+              <text x="240" y="404" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="4" fill="#1B211D">BARBARUM</text>
+              <line x1="186" y1="418" x2="294" y2="418" stroke="#C58A2B" stroke-opacity=".6"/>
+              <text x="240" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.4" letter-spacing="2.2" fill="#3A4038">SÉRUM FORTALECEDOR</text>
+              <text x="240" y="452" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.4" letter-spacing="2.2" fill="#3A4038">DE BARBA</text>
+              <path d="M240 468 l10.4 6 v12 l-10.4 6 -10.4 -6 v-12 z" fill="none" stroke="#C58A2B" stroke-width="1.4"/>
+              <text x="240" y="516" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.2" letter-spacing="1.2" fill="#6B5A3A">MEL · JOJOBA · RÍCINO</text>
+              <text x="240" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" letter-spacing="2.4" fill="#1B211D">100 mL</text>
+              <text x="240" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" letter-spacing="1.6" fill="#8A6A32">pH 5,2</text>
+            </g>
+            <path d="M200 168 L280 168 L280 210 L200 210 Z" fill="#6A3608"/>
+            <path d="M200 168 L280 168 L280 182 L200 182 Z" fill="#C77A1E" opacity=".55"/>
+            <rect x="194" y="196" width="92" height="10" rx="4" fill="#D8A64A"/>
+            <rect x="194" y="196" width="92" height="3" rx="1.5" fill="#F3D28C" opacity=".7"/>
+            <rect x="188" y="58" width="104" height="116" rx="12" fill="url(#bb-cap)"/>
+            <rect x="188" y="58" width="104" height="116" rx="12" fill="none" stroke="#000" stroke-opacity=".5"/>
+            <g stroke="#fff" stroke-opacity=".055" stroke-width="2">
+              <line x1="200" y1="72" x2="200" y2="162"/><line x1="212" y1="72" x2="212" y2="162"/>
+              <line x1="224" y1="72" x2="224" y2="162"/><line x1="236" y1="72" x2="236" y2="162"/>
+              <line x1="248" y1="72" x2="248" y2="162"/><line x1="260" y1="72" x2="260" y2="162"/>
+              <line x1="272" y1="72" x2="272" y2="162"/><line x1="284" y1="72" x2="284" y2="162"/>
+            </g>
+            <path d="M206 26 L274 26 C286 26 294 34 294 46 L294 62 L186 62 L186 46 C186 34 194 26 206 26 Z" fill="url(#bb-cap)"/>
+            <ellipse cx="240" cy="30" rx="26" ry="6" fill="#fff" opacity=".08"/>
+            <rect x="198" y="66" width="8" height="100" rx="4" fill="#fff" opacity=".08"/>
+            <rect x="276" y="66" width="4" height="100" rx="2" fill="#fff" opacity=".04"/>
+          </svg>
+          <div class="badge" aria-hidden="true">
+            <span class="badge__top">pH</span>
+            <span class="badge__big">5,2</span>
+            <span class="badge__bottom">testado com<br>20 voluntários</span>
+          </div>
+        </div>
+      </div>
+      <dl class="hero__stats" data-enter style="--i:4">
+        <div class="stat">
+          <dt>pH final</dt>
+          <dd>5,2<span>±0,1</span><small>faixa fisiológica 5,0–5,5</small></dd>
+        </div>
+        <div class="stat">
+          <dt>Espalhabilidade</dt>
+          <dd>4,8<span>/5</span><small>teste sensorial com 20 voluntários</small></dd>
+        </div>
+        <div class="stat">
+          <dt>Resíduo oleoso</dt>
+          <dd>0<small>relatos de resíduo oleoso ou pegajoso</small></dd>
+        </div>
+      </dl>
+    </div>
+    <div class="wrap hero__foot">
+      <span class="hero__cue">Role para ver a fórmula</span>
+      <span class="hero__meta">Mel · Jojoba · Rícino</span>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="problema" aria-labelledby="problema-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span class="eyebrow__num">01</span> O problema</p>
+        <h2 class="h2" id="problema-title">Ressecamento, quebra e <em>oleosidade</em> não são detalhes.</h2>
+        <p class="lead">O mercado masculino cresceu. Mas boa parte dos produtos convencionais usa óleos minerais pesados ou silicones que dão brilho superficial — e podem obstruir os poros.</p>
+      </header>
+      <div class="problem-grid">
+        <article class="problem-item">
+          <span class="problem-item__num">01</span>
+          <div><h3>Ressecamento da pele e dos fios</h3><p>A pele sob a barba também pede hidratação, não apenas o fio.</p></div>
+        </article>
+        <article class="problem-item">
+          <span class="problem-item__num">02</span>
+          <div><h3>Quebra e foliculite</h3><p>Fios frágeis e irritações comuns ao barbear comprometem o cuidado diário.</p></div>
+        </article>
+        <article class="problem-item">
+          <span class="problem-item__num">03</span>
+          <div><h3>Oleosidade residual</h3><p>Brilho pesado e sensação pegajosa depois da aplicação.</p></div>
+        </article>
+        <article class="problem-item">
+          <span class="problem-item__num">04</span>
+          <div><h3>Fórmulas pouco funcionais</h3><p>Produtos que não tratam o folículo piloso nem a barreira cutânea.</p></div>
+        </article>
+      </div>
+      <div class="problem__close">
+        <p class="problem__statement">A proposta: uma fórmula leve, de apelo natural, que trate o fio e a pele <em>sem oclusão</em>.</p>
+        <img class="problem__plant" src="assets/img/plant-illustration.png" width="700" height="700" alt="" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="formula" aria-labelledby="formula-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span class="eyebrow__num">02</span> A fórmula</p>
+        <h2 class="h2" id="formula-title">A fórmula, <em>ativo por ativo</em>.</h2>
+        <p class="lead">Cinco grupos que se complementam: umectar, condicionar, fortalecer, acalmar e conservar. Cada escolha tem uma função descrita no estudo.</p>
+      </header>
+      <div class="formula">
+        <div class="tabs" role="tablist" aria-label="Grupos de ingredientes">
+          <button class="tab is-active" id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1" tabindex="0">
+            <span class="tab__num">01</span><span class="tab__name">Umectação</span><span class="tab__items">Mel · Glicerina · Água purificada</span>
+          </button>
+          <button class="tab" id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1">
+            <span class="tab__num">02</span><span class="tab__name">Lipídios leves</span><span class="tab__items">Jojoba · Rícino</span>
+          </button>
+          <button class="tab" id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="-1">
+            <span class="tab__num">03</span><span class="tab__name">Complexo vitamínico</span><span class="tab__items">Pantenol · Niacinamida · Biotina</span>
+          </button>
+          <button class="tab" id="tab-4" role="tab" aria-selected="false" aria-controls="panel-4" tabindex="-1">
+            <span class="tab__num">04</span><span class="tab__name">Botânicos</span><span class="tab__items">Alecrim · Babosa</span>
+          </button>
+          <button class="tab" id="tab-5" role="tab" aria-selected="false" aria-controls="panel-5" tabindex="-1">
+            <span class="tab__num">05</span><span class="tab__name">Segurança</span><span class="tab__items">Ácido cítrico · Conservantes</span>
+          </button>
+        </div>
+        <div class="panels">
+          <article class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+            <span class="panel__index">01 / 05 · Fase aquosa</span>
+            <h3>Umectação</h3>
+            <p class="panel__latin">Mel, glicerina e água purificada</p>
+            <p class="panel__body">O mel é higroscópico: atrai e retém água na epiderme. Rico em açúcares, minerais e compostos fenólicos, também traz ação antioxidante e antimicrobiana, ajudando contra irritações comuns ao barbear. A glicerina reforça a umectação; a água purificada é a base da fase aquosa.</p>
+            <ul class="chips"><li>Higroscópico</li><li>Antioxidante</li><li>Antimicrobiano</li><li>Maciez</li></ul>
+            <p class="panel__note">A fase aquosa é homogeneizada sob agitação branda e aquecimento controlado.</p>
+          </article>
+          <article class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+            <span class="panel__index">02 / 05 · Fase oleosa</span>
+            <h3>Lipídios leves</h3>
+            <p class="panel__latin">Jojoba (<em>Simmondsia chinensis</em>) e rícino (<em>Ricinus communis</em>)</p>
+            <p class="panel__body">A jojoba é rica em ésteres de cera e tem alta afinidade com o sebo humano: regula a oleosidade sem efeito oclusivo severo. O rícino, rico em ácido ricinoleico, auxilia na selagem cuticular, no encorpamento do fio e no estímulo à circulação local.</p>
+            <ul class="chips"><li>Afinidade com o sebo</li><li>Regula oleosidade</li><li>Selagem cuticular</li><li>Encorpamento</li></ul>
+            <p class="panel__note">A fase oleosa é vertida sob agitação constante até a formação de uma emulsão fluida e homogênea.</p>
+          </article>
+          <article class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+            <span class="panel__index">03 / 05 · Complexo nutritivo</span>
+            <h3>Complexo vitamínico</h3>
+            <p class="panel__latin">Pantenol (B5), niacinamida (B3) e biotina</p>
+            <p class="panel__body">O pantenol penetra na haste capilar, retém umidade e confere flexibilidade aos fios. A niacinamida melhora a função de barreira cutânea e reduz processos inflamatórios. A biotina atua como coenzima essencial na síntese de queratina, fortalecendo a estrutura dos fios fragilizados.</p>
+            <ul class="chips"><li>Hidratação</li><li>Barreira cutânea</li><li>Síntese de queratina</li><li>Flexibilidade</li></ul>
+            <p class="panel__note">Os ativos são incorporados à temperatura ambiente, para preservar a integridade dos termossensíveis.</p>
+          </article>
+          <article class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden>
+            <span class="panel__index">04 / 05 · Extratos vegetais</span>
+            <h3>Botânicos</h3>
+            <p class="panel__latin">Alecrim (<em>Rosmarinus officinalis</em>) e babosa (<em>Aloe barbadensis</em>)</p>
+            <p class="panel__body">O extrato de alecrim estimula a microcirculação periférica da pele e reforça a ação tonificante da fórmula. O extrato de babosa acalma eventuais irritações epidérmicas. Juntos, completam o cuidado com a pele facial.</p>
+            <ul class="chips"><li>Microcirculação</li><li>Acalma</li><li>Tonifica</li><li>Extratos vegetais</li></ul>
+            <p class="panel__note">Os extratos são adicionados após o resfriamento da fase aquosa, para preservar os ativos.</p>
+          </article>
+          <article class="panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" tabindex="0" hidden>
+            <span class="panel__index">05 / 05 · Estabilidade</span>
+            <h3>Segurança</h3>
+            <p class="panel__latin">Ácido cítrico, fenoxietanol e etilhexilglicerina</p>
+            <p class="panel__body">O pH é ajustado com ácido cítrico para a faixa fisiológica da pele facial, entre 5,0 e 5,5. Fenoxietanol e etilhexilglicerina compõem o sistema conservante, garantindo estabilidade microbiológica e segurança dermatológica ao sérum.</p>
+            <ul class="chips"><li>pH 5,0–5,5</li><li>Conservação</li><li>Segurança</li><li>Uso facial</li></ul>
+            <p class="panel__note">Fórmula planejada para uso facial. O pH final medido foi 5,2 ± 0,1.</p>
+          </article>
+        </div>
+      </div>
+      <p class="formula__foot"><span class="dot"></span>Fórmula planejada para uso facial · pH ajustado para 5,0–5,5</p>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="metodo" aria-labelledby="metodo-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span class="eyebrow__num">03</span> Método</p>
+        <h2 class="h2" id="metodo-title">Do laboratório ao <em>frasco</em>.</h2>
+        <p class="lead">Estudo aplicado, de abordagem quali-quantitativa e delineamento experimental. A formulação foi manipulada em escala de laboratório e avaliada em duas etapas.</p>
+      </header>
+      <div class="method">
+        <ol class="steps">
+          <li><span class="steps__num">01</span><div><h3>Fase aquosa</h3><p>Água purificada, glicerina e mel, homogeneizados sob agitação branda e aquecimento controlado.</p></div></li>
+          <li><span class="steps__num">02</span><div><h3>Ativos e extratos</h3><p>Pantenol, niacinamida, biotina, alecrim e babosa incorporados à temperatura ambiente, para preservar os termossensíveis.</p></div></li>
+          <li><span class="steps__num">03</span><div><h3>Fase oleosa</h3><p>Jojoba e rícino vertidos sob agitação constante até a emulsão fluida e homogênea.</p></div></li>
+          <li><span class="steps__num">04</span><div><h3>pH e conservação</h3><p>Fenoxietanol e etilhexilglicerina; pH ajustado com ácido cítrico para a faixa de 5,0 a 5,5.</p></div></li>
+        </ol>
+        <aside class="tech-card" aria-label="Ficha técnica do sérum">
+          <p class="tech-card__label">Ficha técnica</p>
+          <dl>
+            <div class="row"><dt>Aspecto</dt><dd>Emulsão homogênea, fluida, sem separação de fases</dd></div>
+            <div class="row"><dt>Cor</dt><dd>Levemente amarelada</dd></div>
+            <div class="row"><dt>Odor</dt><dd>Característico, suave</dd></div>
+            <div class="row"><dt>pH</dt><dd>5,2 ± 0,1</dd></div>
+            <div class="row"><dt>Volume</dt><dd>100 mL</dd></div>
+            <div class="row"><dt>Uso</dt><dd>Facial</dd></div>
+            <div class="row"><dt>Conservação</dt><dd>Fenoxietanol + etilhexilglicerina</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <ul class="method__stats">
+        <li class="method__stat"><strong>20</strong><span>voluntários no teste sensorial</span></li>
+        <li class="method__stat"><strong>18–45</strong><span>anos de idade</span></li>
+        <li class="method__stat"><strong>5</strong><span>pontos na escala hedônica</span></li>
+        <li class="method__stat"><strong>14</strong><span>dias de observação da estabilidade</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="resultados" aria-labelledby="resultados-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow"><span class="eyebrow__num">04</span> Resultados</p>
+        <h2 class="h2" id="resultados-title">4,8 de 5 em <em>espalhabilidade</em>.</h2>
+        <p class="lead">A emulsão ficou homogênea, fluida e estável nos 14 dias de observação. No teste sensorial, os atributos de leveza se destacaram.</p>
+      </header>
+      <div class="results">
+        <div class="ph">
+          <p class="ph__value">5,2<span>±0,1</span></p>
+          <p class="ph__label">pH final · compatível com a faixa fisiológica da pele facial</p>
+          <div class="ph-scale" aria-hidden="true">
+            <div class="ph-scale__track"></div>
+            <div class="ph-scale__band"></div>
+            <div class="ph-scale__marker"></div>
+            <div class="ph-scale__labels">
+              <span style="left:0%">4,0</span><span style="left:40%">5,0</span><span style="left:60%">5,5</span><span style="left:100%">6,5</span>
+            </div>
+          </div>
+        </div>
+        <div class="bars">
+          <div class="bar">
+            <div class="bar__head"><span>Espalhabilidade</span><span class="bar__value">4,8</span></div>
+            <div class="bar__track"><span class="bar__fill" style="--w:96%;--d:.05s"></span></div>
+          </div>
+          <div class="bar">
+            <div class="bar__head"><span>Absorção</span><span class="bar__value">4,6</span></div>
+            <div class="bar__track"><span class="bar__fill" style="--w:92%;--d:.18s"></span></div>
+          </div>
+          <div class="bar">
+            <div class="bar__head"><span>Maciez e alinhamento</span><span class="bar__value">4,7</span></div>
+            <div class="bar__track"><span class="bar__fill" style="--w:94%;--d:.31s"></span></div>
+          </div>
+          <p class="bars__note">Escala hedônica de 5 pontos · 20 voluntários</p>
+        </div>
+      </div>
+      <figure class="quote">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>A totalidade dos participantes relatou ausência de resíduo oleoso ou pegajoso na pele após a aplicação.</blockquote>
+          <figcaption>Teste sensorial · 20 voluntários</figcaption>
+        </div>
+      </figure>
+      <div class="reading">
+        <div class="reading__col">
+          <h3>O que os resultados permitem dizer</h3>
+          <ul>
+            <li>Boa aceitação sensorial no teste realizado.</li>
+            <li>Resultados compatíveis com a proposta de leveza.</li>
+            <li>pH compatível com a fisiologia cutânea facial.</li>
+          </ul>
+        </div>
+        <div class="reading__col reading__col--warn">
+          <h3>O que ainda não permitem dizer</h3>
+          <ul>
+            <li>Que o sérum acelera o crescimento dos fios.</li>
+            <li>Que a eficácia se mantém no uso prolongado.</li>
+            <li>Que a estabilidade de prateleira está comprovada.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream" id="colmeia" aria-labelledby="colmeia-title">
+    <div class="wrap">
+      <div class="comb-layout">
+        <div class="comb-copy">
+          <p class="eyebrow"><span class="eyebrow__num">05</span> A colmeia</p>
+          <h2 class="h2" id="colmeia-title">Por que a colmeia é <em>hexagonal</em>.</h2>
+          <p class="lead">A geometria que inspirou a marca resolve quatro problemas de uma vez. Não é só forma: é economia, resistência e organização.</p>
+          <ol class="reasons">
+            <li data-cell="0"><span class="reasons__num">01</span><div><h3>Aproveitamento do espaço</h3><p>Hexágonos se encaixam sem deixar vãos, cobrindo mais área com menos desperdício.</p></div></li>
+            <li data-cell="2"><span class="reasons__num">02</span><div><h3>Economia de material</h3><p>As paredes são compartilhadas entre células: menos material para a mesma estrutura.</p></div></li>
+            <li data-cell="4"><span class="reasons__num">03</span><div><h3>Resistência</h3><p>A distribuição de forças pelas paredes torna a colmeia leve e estável.</p></div></li>
+            <li data-cell="6"><span class="reasons__num">04</span><div><h3>Armazenamento eficiente</h3><p>Células verticais organizam o mel e a criação em um espaço compacto.</p></div></li>
+          </ol>
+        </div>
+        <div class="comb-visual">
+          <svg class="comb-svg" viewBox="-100 -110 520 442" aria-hidden="true">
+            <g class="comb__group" data-cell="1"><polygon class="comb__cell" points="128.17,-74.00 192.26,-37.00 192.26,37.00 128.17,74.00 64.09,37.00 64.09,-37.00"/></g>
+            <g class="comb__group is-marked" data-cell="0"><polygon class="comb__cell" points="0.00,-74.00 64.09,-37.00 64.09,37.00 0.00,74.00 -64.09,37.00 -64.09,-37.00"/><text class="comb__num" x="0" y="7" text-anchor="middle">01</text></g>
+            <g class="comb__group" data-cell="3"><polygon class="comb__cell" points="64.09,37.00 128.17,74.00 128.17,148.00 64.09,185.00 -0.00,148.00 0.00,74.00"/></g>
+            <g class="comb__group is-marked" data-cell="2"><polygon class="comb__cell" points="256.34,-74.00 320.43,-37.00 320.43,37.00 256.34,74.00 192.26,37.00 192.26,-37.00"/><text class="comb__num" x="256.34" y="7" text-anchor="middle">02</text></g>
+            <g class="comb__group" data-cell="5"><polygon class="comb__cell" points="320.43,37.00 384.52,74.00 384.52,148.00 320.43,185.00 256.34,148.00 256.34,74.00"/></g>
+            <g class="comb__group is-marked" data-cell="4"><polygon class="comb__cell" points="192.26,37.00 256.34,74.00 256.34,148.00 192.26,185.00 128.17,148.00 128.17,74.00"/><text class="comb__num" x="192.26" y="118" text-anchor="middle">03</text></g>
+            <g class="comb__group is-marked" data-cell="6"><polygon class="comb__cell" points="0.00,148.00 64.09,185.00 64.09,259.00 0.00,296.00 -64.09,259.00 -64.09,185.00"/><text class="comb__num" x="0" y="229" text-anchor="middle">04</text></g>
+            <g class="comb__group" data-cell="7"><polygon class="comb__cell" points="128.17,148.00 192.26,185.00 192.26,259.00 128.17,296.00 64.09,259.00 64.09,185.00"/></g>
+            <g class="comb__group" data-cell="8"><polygon class="comb__cell" points="256.34,148.00 320.43,185.00 320.43,259.00 256.34,296.00 192.26,259.00 192.26,185.00"/></g>
+          </svg>
+          <svg class="comb-path" viewBox="0 0 220 140" aria-hidden="true"><path d="M8 118 C46 30 132 18 170 62" fill="none" stroke="rgba(27,33,29,.28)" stroke-width="1" stroke-dasharray="3 7"/></svg>
+          <img class="comb-bee" src="assets/img/bee-illustration.png" width="700" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--project" id="projeto" aria-labelledby="projeto-title">
+    <div class="wrap">
+      <div class="project">
+        <div class="project__copy">
+          <p class="eyebrow"><span class="eyebrow__num">06</span> O projeto</p>
+          <h2 class="h2" id="projeto-title">Um frasco, cinco estudantes, quatro <em>disciplinas</em>.</h2>
+          <p class="lead">O Barbarum nasceu como resumo expandido do 3º trimestre: da seleção de matérias-primas à análise sensorial.</p>
+          <h3 class="project__label">Equipe</h3>
+          <ul class="team">
+            <li>Arthur Giovanni Schirmer</li>
+            <li>Cauã Krakhecke Franck</li>
+            <li>Frederico Gabriel Canal Beck</li>
+            <li>Mateus Rupp Gerhardt</li>
+            <li>Vitor Luiz Dal Pizzol</li>
+          </ul>
+          <div class="disciplines">
+            <div class="discipline"><h3>Química</h3><p>Ingredientes, misturas e pH da fórmula.</p></div>
+            <div class="discipline"><h3>Biologia</h3><p>Relação dos ativos com a pele e os fios.</p></div>
+            <div class="discipline"><h3>Matemática</h3><p>Medidas, proporções e custos de produção.</p></div>
+            <div class="discipline"><h3>Ciências</h3><p>Avaliação da estabilidade e da aceitação do sérum.</p></div>
+          </div>
+        </div>
+        <div class="project__visual">
+          <figure class="brand-frame">
+            <img src="assets/img/barbarum-logo.jpg" width="760" height="760" alt="Identidade visual do Barbarum: homem de barba, óculos escuros, abelhas e favos de mel." loading="lazy" decoding="async">
+          </figure>
+          <aside class="viability" aria-label="Simulação de custo e viabilidade">
+            <p class="viability__label">Viabilidade · simulação</p>
+            <div class="viability__grid">
+              <div class="viability__item"><strong>R$ 11,19</strong><span>Custo estimado por frasco de 100 mL</span></div>
+              <div class="viability__item"><strong>R$ 20,00</strong><span>Preço de venda simulado</span></div>
+              <div class="viability__item"><strong>R$ 0,90</strong><span>DAS estimado por frasco</span></div>
+              <div class="viability__item"><strong>R$ 7,91</strong><span>Saldo antes de outros custos e lucro</span></div>
+            </div>
+            <details class="fineprint">
+              <summary>Premissas da simulação</summary>
+              <p>Simulação didática para 1 frasco de 100 mL. As quantidades da fórmula são hipóteses para fins escolares e precisam ser validadas. O custo não inclui frete, mão de obra, energia, perdas, equipamentos, análise laboratorial ou custos indiretos. Preços pesquisados em 30/11/2026.</p>
+              <p>Tributação: Simples Nacional, 1ª faixa (4,50%), DAS estimado de R$ 0,90 por frasco. No cenário 2026, IBS (0,1%) e CBS (0,9%) somam R$ 0,20 nominais sobre o preço informado; não são um imposto adicional automático e, no Simples, o recolhimento da alíquota-teste fica dispensado para quem cumpre as obrigações acessórias. Enquadramento, NCM, estado, ICMS-ST, PIS e obrigações de 2027 podem alterar o cálculo.</p>
+            </details>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--cream section--conclusion" id="conclusao" aria-labelledby="conclusao-title">
+    <div class="wrap">
+      <div class="conclusion">
+        <div class="conclusion__copy">
+          <p class="eyebrow"><span class="eyebrow__num">07</span> Conclusão</p>
+          <h2 class="h2" id="conclusao-title">Viável na bancada. <br>Promissor no <em>mercado</em>.</h2>
+          <p class="lead">O objetivo de formular, estabilizar e avaliar sensorialmente o sérum foi alcançado. Os próximos passos são medir o que o teste sensorial não mede.</p>
+        </div>
+        <ol class="next">
+          <li><span class="next__num">01</span><h3>Ampliar a estabilidade</h3><p>Ensaios acelerados de longa duração e diferentes condições de armazenamento.</p></li>
+          <li><span class="next__num">02</span><h3>Medir a hidratação</h3><p>Corneometria para quantificar a hidratação cutânea.</p></li>
+          <li><span class="next__num">03</span><h3>Avaliar a conservação</h3><p>Análise microbiológica do sistema conservante.</p></li>
+        </ol>
+      </div>
+      <figure class="pullquote">
+        <blockquote>“É possível substituir ingredientes sintéticos pesados por alternativas botânicas eficientes.”</blockquote>
+        <figcaption>Considerações finais do resumo expandido</figcaption>
+      </figure>
+      <div class="conclusion__actions">
+        <a class="btn" href="#formula">Rever a fórmula
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="link-arrow link-arrow--dark" href="#top">Voltar ao topo
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V5M5 10l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="endmark" aria-hidden="true">Barbarum</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Barbarum — voltar ao início">
+          <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.4 20.4 7.2v9.6L12 21.6 3.6 16.8V7.2Z" fill="none" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M12 7.1 16.4 9.6v5L12 17.1 7.6 14.6v-5Z" fill="currentColor"/>
+          </svg>
+          <span class="brand__word">Barbarum</span>
+        </a>
+        <p class="footer__tag">Mel, extrato de alecrim e extrato de babosa, em uma formulação cosmética natural.</p>
+      </div>
+      <div>
+        <h3>Seções</h3>
+        <ul>
+          <li><a href="#problema">O problema</a></li>
+          <li><a href="#formula">A fórmula</a></li>
+          <li><a href="#metodo">Método</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#colmeia">A colmeia</a></li>
+          <li><a href="#projeto">Projeto</a></li>
+          <li><a href="#conclusao">Conclusão</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Equipe</h3>
+        <ul>
+          <li>Arthur Giovanni Schirmer</li>
+          <li>Cauã Krakhecke Franck</li>
+          <li>Frederico Gabriel Canal Beck</li>
+          <li>Mateus Rupp Gerhardt</li>
+          <li>Vitor Luiz Dal Pizzol</li>
+        </ul>
+      </div>
+    </div>
+    <details class="refs">
+      <summary>Referências do resumo expandido</summary>
+      <ol>
+        <li>ALMEIDA, R. C. <em>Cosmetologia aplicada: ativos e formulações para pele e cabelo.</em> 2. ed. São Paulo: Pharmabooks, 2019.</li>
+        <li>BARBOSA, M. F.; SOUZA, L. H. O papel das vitaminas do complexo B na saúde capilar e na integridade cutânea. <em>Revista Brasileira de Cosmetologia e Dermatologia</em>, São Paulo, v. 14, n. 2, p. 45–58, 2021.</li>
+        <li>MARTINS, P. V.; LIMA, E. S. Propriedades biológicas do mel de abelha e suas aplicações na indústria de cosméticos. <em>Journal of Natural Products and Health</em>, Rio de Janeiro, v. 8, n. 1, p. 112–125, 2020.</li>
+        <li>SILVA, A. R.; OLIVEIRA, C. T. Avaliação do perfil lipídico e estabilidade de óleos vegetais leves em dermocosméticos. <em>Revista de Fitoterápicos e Produtos Naturais</em>, Curitiba, v. 10, n. 3, p. 89–101, 2022.</li>
+        <li>SILVA, K. M. et al. Uso de umectantes naturais em formulações faciais: uma revisão sistemática. <em>Brazilian Journal of Development</em>, Curitiba, v. 6, n. 8, p. 55432–55445, 2020.</li>
+        <li>SOUZA, J. P.; MENDES, T. A.; ROCHA, F. G. Fisiologia da pele masculina e a evolução do mercado de grooming. <em>Dermatologia e Estética Avançada</em>, Porto Alegre, v. 5, n. 4, p. 30–42, 2021.</li>
+      </ol>
+    </details>
+    <div class="footer__bottom">
+      <span>Projeto escolar · Resumo expandido · 3º trimestre · 2026</span>
+      <span>Sérum fortalecedor de barba · 100 mL</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
