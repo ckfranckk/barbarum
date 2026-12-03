@@ -7,7 +7,7 @@ Página única, estática e em pt-BR para apresentar o **sérum fortalecedor de 
 Não há build. Basta abrir `index.html` no navegador. Para servir localmente (recomendado, evita restrições de fonte no `file://`):
 
 ```powershell
-cd sites/barbarum
+cd 10-Projetos/sites/barbarum
 python -m http.server 4173
 # http://127.0.0.1:4173/
 ```
